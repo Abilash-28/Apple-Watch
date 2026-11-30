@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Watch | Innovation on Your Wrist</title>
+
+    <link rel="stylesheet" href="watch.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">WATCH<span>.</span></h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <span id="cartCount">🛒 0</span>
+
+            <button id="themeToggle" aria-label="Toggle dark mode">
+                🌙
+            </button>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">THE FUTURE ON YOUR WRIST</span>
+
+        <h1>
+            A healthier you.
+            <span>A smarter life.</span>
+        </h1>
+
+        <p>
+            Discover the perfect combination of technology,
+            health and style with Apple Watch.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#collection" class="main-btn">
+                Explore Collection →
+            </a>
+
+            <a href="#features" class="secondary-btn">
+                Learn More
+            </a>
+
+        </div>
+
+        <div class="clock-box">
+            <p>Current Time</p>
+            <h3 id="clock">00:00:00</h3>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=900"
+        alt="Premium smartwatch">
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+
+<section class="features section" id="features">
+
+    <div class="section-heading">
+
+        <span>POWERFUL FEATURES</span>
+
+        <h2>Technology that cares.</h2>
+
+        <p>Everything you need for a better everyday life.</p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="emoji">❤️</div>
+            <h3>Heart Monitoring</h3>
+            <p>Monitor your heart rate and stay connected with your health.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">🏃</div>
+            <h3>Fitness Tracking</h3>
+            <p>Track your workouts, movement and daily fitness goals.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">🔔</div>
+            <h3>Smart Notifications</h3>
+            <p>Receive important calls and messages directly on your wrist.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">🌙</div>
+            <h3>Sleep Tracking</h3>
+            <p>Understand your sleeping habits and improve your routine.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COLLECTION SECTION -->
+
+<section class="collection section" id="collection">
+
+    <div class="section-heading">
+
+        <span>OUR COLLECTION</span>
+
+        <h2>Find your perfect watch.</h2>
+
+        <p>Choose a design that matches your personality.</p>
+
+    </div>
+
+
+    <div class="product-grid">
+
+        <div class="product-card">
+
+            <img
+            src="Watch Images/Image.jpg"
+            alt="Classic smartwatch">
+
+            <div class="product-info">
+
+                <h3>Classic Edition</h3>
+
+                <p>Elegant. Simple. Timeless.</p>
+
+                <h4>₹29,900</h4>
+
+                <button class="buy-btn" onclick="addToCart('Classic Edition')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=700"
+            alt="Sport smartwatch">
+
+            <div class="product-info">
+
+                <h3>Sport Edition</h3>
+
+                <p>Made for your active lifestyle.</p>
+
+                <h4>₹34,900</h4>
+
+                <button class="buy-btn" onclick="addToCart('Sport Edition')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700"
+            alt="Modern smartwatch">
+
+            <div class="product-info">
+
+                <h3>Modern Edition</h3>
+
+                <p>Technology meets fashion.</p>
+
+                <h4>₹39,900</h4>
+
+                <button class="buy-btn" onclick="addToCart('Modern Edition')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COLOR SELECTION -->
+
+<section class="color-section section">
+
+    <div class="section-heading">
+
+        <span>MAKE IT YOURS</span>
+
+        <h2>Choose your style.</h2>
+
+        <p>Select your favourite watch color.</p>
+
+    </div>
+
+    <div class="color-container">
+
+        <img
+        id="watchImage"
+        src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=700"
+        alt="Watch color preview">
+
+        <div class="color-options">
+
+            <button class="color-btn black"
+            onclick="changeWatch('#222222', 'Midnight')"
+            aria-label="Midnight"></button>
+
+            <button class="color-btn silver"
+            onclick="changeWatch('#c0c0c0', 'Silver')"
+            aria-label="Silver"></button>
+
+            <button class="color-btn blue"
+            onclick="changeWatch('#4169e1', 'Blue')"
+            aria-label="Blue"></button>
+
+            <button class="color-btn red"
+            onclick="changeWatch('#d94343', 'Red')"
+            aria-label="Red"></button>
+
+        </div>
+
+        <h3 id="selectedColor">Selected: Midnight</h3>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY SECTION -->
+
+<section class="gallery section" id="gallery">
+
+    <div class="section-heading">
+
+        <span>THE DETAILS</span>
+
+        <h2>Beauty in every detail.</h2>
+
+    </div>
+
+
+    <div class="gallery-grid">
+
+        <img src="Watch Images/watch-face.jpg" alt="Watch gallery one">
+
+        <img src="Watch Images/watch-nike2.jpg" alt="Watch gallery two">
+
+        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Watch gallery three">
+
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Watch gallery four">
+
+    </div>
+
+</section>
+
+
+<!-- FINAL BANNER -->
+
+<section class="banner">
+
+    <span>YOUR NEXT CHAPTER STARTS HERE</span>
+
+    <h2>Make every second count.</h2>
+
+    <p>Innovation. Fitness. Lifestyle. All on your wrist.</p>
+
+    <a href="#collection" class="main-btn">
+        Discover Your Watch →
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>WATCH<span>.</span></h2>
+
+    <p>Designed for a smarter lifestyle.</p>
+
+    <p class="copyright">
+        © 2026 Watch Website. All rights reserved.
+    </p>
+
+</footer>
+
+
+<button id="topButton" onclick="scrollToTop()">
+    ↑
+</button>
+
+
+<script src="watch.js"></script>
+
+</body>
+</html>
